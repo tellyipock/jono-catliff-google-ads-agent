@@ -2,6 +2,8 @@
 
 Run your own Google Ads with Claude Code. Eight commands, one repo, free. The API scripts are already written, so Claude runs them instead of spending hours writing them. Everything it builds lands paused - nothing spends until you say yes.
 
+Want the walkthrough, more free blueprints and the prompts from my other videos? Join the [free Automatable community](https://jonocatliff.com/skool-free/github/google-ads-agent).
+
 ```
 git clone https://github.com/youtube-jono/google-ads-agent.git
 cd google-ads-agent
@@ -48,5 +50,5 @@ Your keys live in `.env`, which is never committed. Nothing in this repo sends t
 
 This is the free version, frozen at the video. The paid community has the living one: the full account setup, the context layer that scrapes your proof, the competitor scout, the full 18-part landing page and the sitelink pages, Local Services Ads, the daily search-terms pass, the fortnightly ad tests, account scaling, and the client proposal.
 
-Free community and every free blueprint: https://www.skool.com/automatable-free/about
-Paid community, 7-day trial: https://www.skool.com/automatable/about
+Free community and every free blueprint: https://jonocatliff.com/skool-free/github/google-ads-agent
+Paid community, 7-day trial: https://jonocatliff.com/skool/github/google-ads-agent
