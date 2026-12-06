@@ -46,9 +46,4 @@ No developer token and no manager account are needed. One thing the video does n
 
 Your keys live in `.env`, which is never committed. Nothing in this repo sends them anywhere except Google.
 
-## What's in the paid version
-
-This is the free version, frozen at the video. The paid community has the living one: the full account setup, the context layer that scrapes your proof, the competitor scout, the full 18-part landing page and the sitelink pages, Local Services Ads, the daily search-terms pass, the fortnightly ad tests, account scaling, and the client proposal.
-
 Free community and every free blueprint: https://jonocatliff.com/skool-free/github/google-ads-agent
-Paid community, 7-day trial: https://jonocatliff.com/skool/github/google-ads-agent
